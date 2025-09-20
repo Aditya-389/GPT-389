@@ -21,7 +21,7 @@ export default function ChatApp() {
 
   async function callServer(inputText) {
     try {
-      const response = await fetch("http://localhost:3000/chat", {
+      const response = await fetch(`${import.meta.env.VITE_BACKEND_URL}/chat`, {
         method: "POST",
         headers: { "content-type": "application/json" },
         body: JSON.stringify({ threadId, message: inputText }),
