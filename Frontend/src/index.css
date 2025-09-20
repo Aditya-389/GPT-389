@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+:root {
+  background: rgb(229, 229, 229);
+  color: black;
+  
+}
+
+
+/* Works for Chrome, Edge, Safari */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #171717; /* neutral-900 */
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #404040; /* neutral-700 */
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: #525252; /* neutral-600 */
+}
+
+/* Firefox */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #404040 #171717;
+}
